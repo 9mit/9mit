@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="20" viewBox="0 0 148 20" role="img" aria-label="CodeSamjho: Live SaaS">
+  <rect x="0" y="0" width="77" height="20" fill="#172536"/>
+  <rect x="77" y="0" width="71" height="20" fill="#244B60"/>
+  <rect x="0.5" y="0.5" width="147" height="19" fill="none" stroke="#2B445E" stroke-width="1"/>
+  
+  <text x="38.5" y="13.6" text-anchor="middle" fill="#DCE6F0" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.0">CodeSamjho</text>
+  <text x="112.5" y="13.6" text-anchor="middle" fill="#FFFFFF" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.0" font-weight="700">Live SaaS</text>
+</svg>

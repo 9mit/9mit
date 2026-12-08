@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="20" viewBox="0 0 94 20" role="img" aria-label="Hugging Face">
+  <rect x="0" y="0" width="94" height="20" fill="#172536"/>
+  <rect x="0" y="0" width="4" height="20" fill="#FFD21E"/>
+  <rect x="0.5" y="0.5" width="93" height="19" fill="none" stroke="#2B445E" stroke-width="1"/>
+  
+  <text x="49.0" y="13.6" text-anchor="middle" fill="#DCE6F0" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.0" font-weight="600">Hugging Face</text>
+</svg>

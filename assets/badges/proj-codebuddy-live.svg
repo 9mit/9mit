@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="22" viewBox="0 0 83 22" role="img" aria-label="Live App">
+  <rect x="0" y="0" width="83" height="22" fill="#244B60"/>
+  
+  <rect x="0.5" y="0.5" width="82" height="21" fill="none" stroke="#2B445E" stroke-width="1"/>
+  <g transform="translate(7, 4.0)"><circle cx="7" cy="7" r="5" stroke="#DCE6F0" stroke-width="1.2"/><ellipse cx="7" cy="7" rx="2.2" ry="5" stroke="#DCE6F0" stroke-width="1"/><line x1="2" y1="7" x2="12" y2="7" stroke="#DCE6F0" stroke-width="1"/></g>
+  <text x="53.0" y="14.8" text-anchor="middle" fill="#FFFFFF" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="600">Live App</text>
+</svg>

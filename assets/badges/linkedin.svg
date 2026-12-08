@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="20" viewBox="0 0 64 20" role="img" aria-label="LinkedIn">
+  <rect x="0" y="0" width="64" height="20" fill="#0A66C2"/>
+  
+  <rect x="0.5" y="0.5" width="63" height="19" fill="none" stroke="#2B445E" stroke-width="1"/>
+  
+  <text x="32.0" y="13.6" text-anchor="middle" fill="#FFFFFF" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.0" font-weight="600">LinkedIn</text>
+</svg>

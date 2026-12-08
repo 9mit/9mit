@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="22" viewBox="0 0 220 22" role="img" aria-label="Live Product: codesamjho.online">
+  <rect x="0" y="0" width="99" height="22" fill="#172536"/>
+  <rect x="99" y="0" width="121" height="22" fill="#244B60"/>
+  <rect x="0.5" y="0.5" width="219" height="21" fill="none" stroke="#2B445E" stroke-width="1"/>
+  <g transform="translate(6, 4.0)"><path d="M7 1.2C9.2 2.8 10.1 5.3 9.8 8.2L7 10.6L4.2 8.2C3.9 5.3 4.8 2.8 7 1.2Z" stroke="#DCE6F0" stroke-width="1.2" stroke-linejoin="round"/><circle cx="7" cy="5.4" r="1.1" fill="#EAB779"/></g>
+  <text x="60.5" y="14.8" text-anchor="middle" fill="#DCE6F0" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5">Live Product</text>
+  <text x="159.5" y="14.8" text-anchor="middle" fill="#FFFFFF" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700">codesamjho.online</text>
+</svg>

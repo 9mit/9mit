@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="95" height="22" viewBox="0 0 95 22" role="img" aria-label="Live Demo">
+  <rect x="0" y="0" width="95" height="22" fill="#244B60"/>
+  
+  <rect x="0.5" y="0.5" width="94" height="21" fill="none" stroke="#2B445E" stroke-width="1"/>
+  <g transform="translate(7, 4.0)"><circle cx="7" cy="7" r="5" fill="#FFD21E"/><circle cx="5.3" cy="6" r="0.8" fill="#172536"/><circle cx="8.7" cy="6" r="0.8" fill="#172536"/><path d="M4.8 8.3C5.4 9.5 8.6 9.5 9.2 8.3" stroke="#172536" stroke-width="1.1" stroke-linecap="round"/></g>
+  <text x="59.0" y="14.8" text-anchor="middle" fill="#FFFFFF" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="600">Live Demo</text>
+</svg>
